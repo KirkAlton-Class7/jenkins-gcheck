@@ -5,9 +5,9 @@
 
 terraform {
   backend "s3" {
-    bucket       = "kirkdevsecops-terraform-state"
-    key          = "jenkins/dev/jenkins_gcheck/terraform.tfstate"
-    region       = "us-west-2"
-    encrypt      = true
+    bucket  = "kirkdevsecops-terraform-state"
+    key     = "jenkins/dev/jenkins_gcheck/terraform.tfstate"
+    region  = "us-west-2"
+    encrypt = true
   }
 }
