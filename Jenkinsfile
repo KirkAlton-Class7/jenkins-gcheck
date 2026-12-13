@@ -207,11 +207,11 @@ pipeline {
     // --------------------------------------------------------------------
     post {
         success {
-            echo '✅ Terraform deployment completed!'
+            echo 'SUCCESS: Terraform deployment completed!'
             // Future: slackSend(color: 'good', message: 'Deployment successful')
         }
         failure {
-            echo '❌ Terraform deployment failed!'
+            echo 'ERROR: Terraform deployment failed!'
             // Future: slackSend(color: 'danger', message: 'Deployment failed')
         }
     }
