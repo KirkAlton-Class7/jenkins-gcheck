@@ -1,0 +1,72 @@
+---
+claims:
+  - id: CLAIM-001
+    statement: Project README is tracked at README.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-001
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:37Z'
+      valid_for_source_commit: d406252fbf90e23c665a6575da3c32de34a2c108
+  - id: CLAIM-002
+    statement: Terraform input declarations is tracked at variables.tf.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-003
+    evidence_ids:
+      - EVID-003
+    verification_ids:
+      - VERIF-002
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:37Z'
+      valid_for_source_commit: d406252fbf90e23c665a6575da3c32de34a2c108
+  - id: CLAIM-003
+    statement: Terraform configuration is tracked at 02-s3.tf.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-004
+    evidence_ids:
+      - EVID-004
+    verification_ids:
+      - VERIF-003
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:37Z'
+      valid_for_source_commit: d406252fbf90e23c665a6575da3c32de34a2c108
+  - id: CLAIM-004
+    statement: The source revision contains 31 regular tracked files.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-001
+    evidence_ids:
+      - EVID-001
+    verification_ids:
+      - VERIF-004
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:37Z'
+      valid_for_source_commit: d406252fbf90e23c665a6575da3c32de34a2c108
+  - id: CLAIM-005
+    statement: The README introduction mentions Terraform, deployment.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-005
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:37Z'
+      valid_for_source_commit: d406252fbf90e23c665a6575da3c32de34a2c108

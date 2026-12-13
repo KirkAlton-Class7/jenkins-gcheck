@@ -1,0 +1,21 @@
+---
+id: REPO-001
+type: repository
+name: jenkins-gcheck
+purpose: The README introduction mentions Terraform, deployment.
+repository_type:
+  - infrastructure as code
+languages_by_file_extension:
+  Terraform: 7
+  Markdown: 3
+source_commit: d406252fbf90e23c665a6575da3c32de34a2c108
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

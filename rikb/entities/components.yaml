@@ -1,0 +1,23 @@
+---
+components:
+  - id: COMP-001
+    type: documentation
+    name: Project README
+    repo_relative_path: README.md
+    evidence:
+      - EVID-002
+    file_id: FILE-001
+  - id: COMP-002
+    type: infrastructure
+    name: Terraform input declarations
+    repo_relative_path: variables.tf
+    evidence:
+      - EVID-003
+    file_id: FILE-002
+  - id: COMP-003
+    type: infrastructure
+    name: Terraform configuration
+    repo_relative_path: 02-s3.tf
+    evidence:
+      - EVID-004
+    file_id: FILE-003
