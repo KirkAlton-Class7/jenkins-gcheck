@@ -43,3 +43,6 @@ backup/
 # Rendered templates
 rendered/*
 !rendered/.gitkeep
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
